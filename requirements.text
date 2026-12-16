@@ -25,3 +25,7 @@ python-dotenv
 # Testing
 pytest
 httpx
+
+
+docling
+pypdf
