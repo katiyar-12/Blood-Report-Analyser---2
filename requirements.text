@@ -1,0 +1,27 @@
+# Core API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+email-validator
+
+# AI and LLM
+langchain
+langgraph
+langchain-groq
+
+# PDF Extraction and OCR
+pymupdf
+pytesseract
+Pillow
+
+# PDF Generation
+reportlab
+
+# Environment Variables
+python-dotenv
+
+# Testing
+pytest
+httpx
