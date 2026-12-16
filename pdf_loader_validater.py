@@ -48,6 +48,6 @@ def pdf_loader(path) :
         doc = read_pdf(path) 
 
         if doc != False : 
-            return doc 
+            return doc
 
     return "could not load properly try again"
