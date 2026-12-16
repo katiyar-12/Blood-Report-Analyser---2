@@ -42,10 +42,12 @@ def check_extracted_markdown(text )  :
     if len(s) == 0  : 
         return False 
 
-    
-path = "blood report.pdf" 
-if check_pdf(path) == True : 
-    doc = read_pdf(path) 
 
-    if doc != False : 
-        print(doc)
+def pdf_loader(path) : 
+    if check_pdf(path) == True : 
+        doc = read_pdf(path) 
+
+        if doc != False : 
+            return doc 
+
+    return "could not load properly try again"
