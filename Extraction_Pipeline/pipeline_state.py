@@ -1,3 +1,24 @@
+# create state 
+from typing import TypedDict
+from langchain.chat_models import init_chat_model 
+
+
+class PipelineState(TypedDict) : 
+    raw_input : str
+    details_text : str 
+    refined_text : str 
+    final_text : str 
+    final_doc : str 
+    pydantic_text : str 
+
+model = init_chat_model(
+        "groq:openai/gpt-oss-20b" ,
+        max_retries=10, 
+        timeout=120,
+    )
+
+
+
 from reportlab.pdfgen import canvas
 
 
