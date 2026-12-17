@@ -18,7 +18,6 @@ model = init_chat_model(
     )
 
 
-
 from reportlab.pdfgen import canvas
 
 
